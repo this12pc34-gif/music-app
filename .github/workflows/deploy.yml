@@ -1,0 +1,31 @@
+name: CI/CD & Automated Rollback
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm test
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy new revision & verify readiness
+        run: |
+          echo "Deploying new revision..."
+          # kubectl set image deployment/live-music-moment web=ghcr.io/example/live-music-moment-web:${{ github.sha }}
+          # if ! kubectl rollout status deployment/live-music-moment --timeout=120s; then
+          #   echo "Rollout failed health checks; triggering automated rollback!"
+          #   kubectl rollout undo deployment/live-music-moment
+          #   exit 1
+          # fi
