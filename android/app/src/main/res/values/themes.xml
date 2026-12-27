@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LiveMusicMoment" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/lmm_accent</item>
+        <item name="colorOnPrimary">@color/lmm_black</item>
+        <item name="colorPrimaryContainer">@color/lmm_accent_soft</item>
+        <item name="colorOnPrimaryContainer">@color/lmm_accent</item>
+        <item name="colorSecondary">@color/lmm_accent_2</item>
+        <item name="colorSurface">@color/lmm_surface</item>
+        <item name="colorOnSurface">@color/lmm_text</item>
+        <item name="android:colorBackground">@color/lmm_bg</item>
+        <item name="android:windowBackground">@color/lmm_bg</item>
+        <item name="android:statusBarColor">@color/lmm_surface</item>
+        <item name="android:navigationBarColor">@color/lmm_surface</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.LMM.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.LMM.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/lmm_surface</item>
+        <item name="android:background">@color/lmm_surface</item>
+    </style>
+
+    <style name="BottomNavActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/lmm_accent_soft</item>
+    </style>
+</resources>

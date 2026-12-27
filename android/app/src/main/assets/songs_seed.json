@@ -1,0 +1,1262 @@
+[
+  {
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "language": "Hindi",
+    "duration_sec": 268,
+    "bpm": 94,
+    "mood": "Romantic",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Heeriye",
+    "artist": "Jasleen Royal",
+    "language": "Hindi",
+    "duration_sec": 194,
+    "bpm": 102,
+    "mood": "Dreamy",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh",
+    "language": "Hindi",
+    "duration_sec": 261,
+    "bpm": 88,
+    "mood": "Soulful",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Lut Gaye",
+    "artist": "Jubin Nautiyal",
+    "language": "Hindi",
+    "duration_sec": 228,
+    "bpm": 96,
+    "mood": "Heartfelt",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Raatan Lambiyan",
+    "artist": "Jubin Nautiyal",
+    "language": "Hindi",
+    "duration_sec": 230,
+    "bpm": 100,
+    "mood": "Acoustic",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Raataan",
+    "artist": "B Praak",
+    "language": "Punjabi",
+    "duration_sec": 215,
+    "bpm": 92,
+    "mood": "Deep",
+    "cover_url": "/assets/covers/punjabi-night.webp"
+  },
+  {
+    "title": "Lollipop Lagelu",
+    "artist": "Pawan Singh",
+    "language": "Bhojpuri",
+    "duration_sec": 205,
+    "bpm": 128,
+    "mood": "Upbeat",
+    "cover_url": "/assets/covers/folk-rhythm.webp"
+  },
+  {
+    "title": "52 Gaj Ka Daman",
+    "artist": "Renuka Panwar",
+    "language": "Haryanvi",
+    "duration_sec": 189,
+    "bpm": 124,
+    "mood": "Festive",
+    "cover_url": "/assets/covers/folk-rhythm.webp"
+  },
+  {
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "duration_sec": 263,
+    "bpm": 95,
+    "mood": "Acoustic",
+    "cover_url": "/assets/covers/acoustic-english.webp"
+  },
+  {
+    "title": "Chaleya",
+    "artist": "Arijit Singh",
+    "language": "Hindi",
+    "duration_sec": 200,
+    "bpm": 108,
+    "mood": "Groove",
+    "cover_url": "/assets/covers/hindi-soul.webp"
+  },
+  {
+    "title": "Softly",
+    "artist": "Karan Aujla",
+    "language": "Punjabi",
+    "duration_sec": 155,
+    "bpm": 112,
+    "mood": "Smooth",
+    "cover_url": "/assets/covers/punjabi-night.webp"
+  },
+  {
+    "title": "295",
+    "artist": "Sidhu Moose Wala",
+    "language": "Punjabi",
+    "duration_sec": 270,
+    "bpm": 98,
+    "mood": "Anthem",
+    "cover_url": "/assets/covers/punjabi-night.webp"
+  },
+  {
+    "title": "Raja Ji Ke Dilwa",
+    "artist": "Pawan Singh",
+    "language": "Bhojpuri",
+    "duration_sec": 210,
+    "bpm": 122,
+    "mood": "Folk",
+    "cover_url": "/assets/covers/folk-rhythm.webp"
+  },
+  {
+    "title": "Gypsy",
+    "artist": "GD Kaur",
+    "language": "Haryanvi",
+    "duration_sec": 198,
+    "bpm": 118,
+    "mood": "Roadtrip",
+    "cover_url": "/assets/covers/folk-rhythm.webp"
+  },
+  {
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "language": "English",
+    "duration_sec": 226,
+    "bpm": 120,
+    "mood": "Nostalgic",
+    "cover_url": "/assets/covers/acoustic-english.webp"
+  },
+  {
+    "title": "Golmaal 5 Title Track",
+    "artist": "Golmaal 5",
+    "language": "Hindi",
+    "duration_sec": 175,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Dance"
+  },
+  {
+    "title": "Tere Bina Piya",
+    "artist": "KING",
+    "language": "Hindi",
+    "duration_sec": 192,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Vailiyaan de Sardaar",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 209,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Trending"
+  },
+  {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Dilfek",
+    "language": "Indipop",
+    "duration_sec": 226,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Melodic"
+  },
+  {
+    "title": "Daddy Cool – KING Version",
+    "artist": "KING",
+    "language": "Hindi",
+    "duration_sec": 243,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Party"
+  },
+  {
+    "title": "Sindoor Se",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 260,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Soulful"
+  },
+  {
+    "title": "Mere Sapno Ki Rani – Remix",
+    "artist": "DJ Remix",
+    "language": "Hindi",
+    "duration_sec": 182,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Remix"
+  },
+  {
+    "title": "Tu Keh De Toh",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 199,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Gunmaaster G9",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 216,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Action"
+  },
+  {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Devotional",
+    "language": "Hindi",
+    "duration_sec": 233,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Bhakti"
+  },
+  {
+    "title": "Saawan Aaya Hai",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 250,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Monsoon"
+  },
+  {
+    "title": "Tu Mil Jaaye",
+    "artist": "KING",
+    "language": "Hindi",
+    "duration_sec": 267,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Ghar Lagda",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 189,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Warm"
+  },
+  {
+    "title": "Yeh Bawla Hai",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 206,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Upbeat"
+  },
+  {
+    "title": "Dard-e-Dil Dard-e-Jigar",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 223,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Classic"
+  },
+  {
+    "title": "Judi Jodi",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 240,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Folk"
+  },
+  {
+    "title": "Ichak Dana",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 257,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Retro"
+  },
+  {
+    "title": "Who Is He?",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 179,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Thriller"
+  },
+  {
+    "title": "Main Ram",
+    "artist": "Ramayana",
+    "language": "Hindi",
+    "duration_sec": 196,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Bhakti"
+  },
+  {
+    "title": "Mangal Rang",
+    "artist": "Ramayana",
+    "language": "Hindi",
+    "duration_sec": 213,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Devotional"
+  },
+  {
+    "title": "The Soul Of Yellamma",
+    "artist": "Yellamma",
+    "language": "Hindi",
+    "duration_sec": 230,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Soulful"
+  },
+  {
+    "title": "KING",
+    "artist": "KING",
+    "language": "Hindi",
+    "duration_sec": 247,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Pop"
+  },
+  {
+    "title": "Jaan Hai Tu Meri Title Track",
+    "artist": "Jaan Hai Tu Meri",
+    "language": "Hindi",
+    "duration_sec": 264,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Chor Nikal Ke Bhaga 2 Title Track",
+    "artist": "Chor Nikal Ke Bhaga 2",
+    "language": "Hindi",
+    "duration_sec": 186,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Thriller"
+  },
+  {
+    "title": "Call Me Bae - Season 2",
+    "artist": "OST",
+    "language": "Hindi",
+    "duration_sec": 203,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Pop"
+  },
+  {
+    "title": "Jabse Tu Hain Mili",
+    "artist": "Moonwalk",
+    "language": "Hindi",
+    "duration_sec": 220,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Dil Tu Sambhal Lega Na",
+    "artist": "Adhure Hum Adhure Tum",
+    "language": "Hindi",
+    "duration_sec": 237,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Sad"
+  },
+  {
+    "title": "Janiye 2.0",
+    "artist": "Chor Nikal Ke Bhaga 2",
+    "language": "Hindi",
+    "duration_sec": 254,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Gabbar Singh",
+    "artist": "Hero Ki Horrorine",
+    "language": "Hindi",
+    "duration_sec": 176,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Energetic"
+  },
+  {
+    "title": "Awadh Ke Ram Chale",
+    "artist": "Ramayana",
+    "language": "Hindi",
+    "duration_sec": 193,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Gori Tere Pyaar Mein",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 210,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Namami Gange",
+    "artist": "Pyaade",
+    "language": "Hindi",
+    "duration_sec": 227,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Ganesh : Dust To Stardust",
+    "artist": "OST",
+    "language": "Hindi",
+    "duration_sec": 244,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Soundtrack"
+  },
+  {
+    "title": "Mileya",
+    "artist": "Call Me Bae - Season 2",
+    "language": "Hindi",
+    "duration_sec": 261,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Chill"
+  },
+  {
+    "title": "Call Me Bae",
+    "artist": "OST",
+    "language": "Hindi",
+    "duration_sec": 183,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Pop"
+  },
+  {
+    "title": "Mr. & Mrs. Grey",
+    "artist": "OST",
+    "language": "Hindi",
+    "duration_sec": 200,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Soundtrack"
+  },
+  {
+    "title": "Ram Aarti - Siyavar Ram Ji",
+    "artist": "Ramayana",
+    "language": "Hindi",
+    "duration_sec": 217,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Bhakti"
+  },
+  {
+    "title": "Har Pal Dil Se",
+    "artist": "Golmaal 5",
+    "language": "Hindi",
+    "duration_sec": 234,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Dance"
+  },
+  {
+    "title": "Proof of Love",
+    "artist": "PagalWorld Selection",
+    "language": "Hindi",
+    "duration_sec": 251,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Ve Junoon",
+    "artist": "Awarapan 2",
+    "language": "Hindi",
+    "duration_sec": 268,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Intense"
+  },
+  {
+    "title": "Hui Malang",
+    "artist": "Malang - Unleash The Madness",
+    "language": "Hindi",
+    "duration_sec": 190,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Dance"
+  },
+  {
+    "title": "Malang (Title Track)",
+    "artist": "Malang - Unleash The Madness",
+    "language": "Hindi",
+    "duration_sec": 207,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Trance"
+  },
+  {
+    "title": "Sukhaan Sukhde",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 224,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 90,
+    "mood": "Soulful"
+  },
+  {
+    "title": "Taama Jaama",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 241,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 97,
+    "mood": "Bhangra"
+  },
+  {
+    "title": "Lights Burn (Sidhu tour version)",
+    "artist": "Sidhu Moose Wala",
+    "language": "Punjabi",
+    "duration_sec": 258,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 104,
+    "mood": "Hip-Hop"
+  },
+  {
+    "title": "Duniya",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 180,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 111,
+    "mood": "Vibe"
+  },
+  {
+    "title": "Heart 2 Heart",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 197,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 118,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Khilauna",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 214,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 125,
+    "mood": "Deep"
+  },
+  {
+    "title": "Vigad Gayi",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 231,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 90,
+    "mood": "Swag"
+  },
+  {
+    "title": "Chain Gawacha",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 248,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 97,
+    "mood": "Folk"
+  },
+  {
+    "title": "Who's That",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 265,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 104,
+    "mood": "Urban"
+  },
+  {
+    "title": "Miss Universe",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 187,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 111,
+    "mood": "Pop"
+  },
+  {
+    "title": "Dream Girl",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 204,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 118,
+    "mood": "Romantic"
+  },
+  {
+    "title": "TAKEYA E NI",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 221,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 125,
+    "mood": "Beat"
+  },
+  {
+    "title": "Area 51",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 238,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 90,
+    "mood": "Bass"
+  },
+  {
+    "title": "Jina Tenu Main",
+    "artist": "Sanjog",
+    "language": "Punjabi",
+    "duration_sec": 255,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 97,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Laare",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 177,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 104,
+    "mood": "Emotional"
+  },
+  {
+    "title": "Since 2003",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 194,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 111,
+    "mood": "Hip-Hop"
+  },
+  {
+    "title": "Aaj Di Raat",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 211,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 118,
+    "mood": "Party"
+  },
+  {
+    "title": "Duaa",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 228,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 125,
+    "mood": "Sufi"
+  },
+  {
+    "title": "Adiye (feat. Sukshinder Shinda)",
+    "artist": "Sukshinder Shinda",
+    "language": "Punjabi",
+    "duration_sec": 245,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 90,
+    "mood": "Bhangra"
+  },
+  {
+    "title": "Bhangra",
+    "artist": "Punjabi Hits",
+    "language": "Punjabi",
+    "duration_sec": 262,
+    "cover_url": "/assets/covers/punjabi-night.webp",
+    "bpm": 97,
+    "mood": "Dance"
+  },
+  {
+    "title": "Teri Yaad",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 184,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Nostalgic"
+  },
+  {
+    "title": "O Sajna",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 201,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Acoustic"
+  },
+  {
+    "title": "Between Distances",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 218,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Indie"
+  },
+  {
+    "title": "Tu Meri Hai",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 235,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Dilruba Dilnasheen (Unplugged)",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 252,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Unplugged"
+  },
+  {
+    "title": "Sajan Sajan - Dark Flip",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 269,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Lo-Fi"
+  },
+  {
+    "title": "Rumaal Aapka 2.0",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 191,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Remix"
+  },
+  {
+    "title": "Kesariya 2.0 (Reprise)",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 208,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Reprise"
+  },
+  {
+    "title": "Dilfek",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 225,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Pop"
+  },
+  {
+    "title": "Boondabandi Asha",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 242,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Monsoon"
+  },
+  {
+    "title": "Dobara Nahi",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 259,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Chill"
+  },
+  {
+    "title": "Husna",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 181,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Acoustic"
+  },
+  {
+    "title": "Naughty Gyal",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 198,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Club"
+  },
+  {
+    "title": "Dil Ka Kya Kare 2.0",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 215,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Pop"
+  },
+  {
+    "title": "Dua",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 232,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 118,
+    "mood": "Soulful"
+  },
+  {
+    "title": "Laut Ke Aa",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 249,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 125,
+    "mood": "Emotional"
+  },
+  {
+    "title": "Hari Bol",
+    "artist": "King of Salangpur",
+    "language": "Indipop",
+    "duration_sec": 266,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 90,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Jai Swaminarayan",
+    "artist": "King of Salangpur",
+    "language": "Indipop",
+    "duration_sec": 188,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 97,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Jai Hanuman",
+    "artist": "King of Salangpur",
+    "language": "Indipop",
+    "duration_sec": 205,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 104,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Khat",
+    "artist": "Indipop",
+    "language": "Indipop",
+    "duration_sec": 222,
+    "cover_url": "/assets/covers/hindi-soul.webp",
+    "bpm": 111,
+    "mood": "Trending"
+  },
+  {
+    "title": "Chhammak Chhammak",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 239,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Dance"
+  },
+  {
+    "title": "SAVDHAAN INDIA",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 256,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Bass"
+  },
+  {
+    "title": "Naina Ka Kajal",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 178,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Folk"
+  },
+  {
+    "title": "Dealer Kako",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 195,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Swag"
+  },
+  {
+    "title": "Gaadi Gundayan Ki Lo-Fi",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 212,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Lo-Fi"
+  },
+  {
+    "title": "Nachdi Phire",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 229,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Dance"
+  },
+  {
+    "title": "You & Me",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 246,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Baba Den Lagrya Hai",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 263,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Desi"
+  },
+  {
+    "title": "Kood kood Nachiye",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 185,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Festive"
+  },
+  {
+    "title": "Kya Baat Hai",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 202,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Upbeat"
+  },
+  {
+    "title": "60 Lakh",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 219,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Roadtrip"
+  },
+  {
+    "title": "Mexico",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 236,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Vibe"
+  },
+  {
+    "title": "Diamond",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 253,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Pop"
+  },
+  {
+    "title": "Tedi Medi",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 175,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Groove"
+  },
+  {
+    "title": "Full Set",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 192,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Party"
+  },
+  {
+    "title": "Banjaara Mai Tera",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 209,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Folk"
+  },
+  {
+    "title": "No Favours",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 226,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Hip-Hop"
+  },
+  {
+    "title": "Zulmi",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 243,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Intense"
+  },
+  {
+    "title": "Gaadi Ka Jhaaj",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 260,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Roadtrip"
+  },
+  {
+    "title": "Balam",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 182,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Bairan)",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 199,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Trending"
+  },
+  {
+    "title": "Bairan",
+    "artist": "Haryanvi Hits",
+    "language": "Haryanvi",
+    "duration_sec": 216,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Trending"
+  },
+  {
+    "title": "Price of the Throne",
+    "artist": "Rajan Vagaiyaraa",
+    "language": "Tamil",
+    "duration_sec": 233,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Mass"
+  },
+  {
+    "title": "Manthira Pataaka",
+    "artist": "Tamil Hits",
+    "language": "Tamil",
+    "duration_sec": 250,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Folk"
+  },
+  {
+    "title": "Love Birds",
+    "artist": "Purushan",
+    "language": "Tamil",
+    "duration_sec": 267,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Moonwalk",
+    "artist": "Moonwalk OST",
+    "language": "Tamil",
+    "duration_sec": 189,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Soundtrack"
+  },
+  {
+    "title": "Aachi Aachi",
+    "artist": "Inji Vellam",
+    "language": "Tamil",
+    "duration_sec": 206,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Fun"
+  },
+  {
+    "title": "Aathi Ennale Mudiyalaye",
+    "artist": "Irandu Vaanam",
+    "language": "Tamil",
+    "duration_sec": 223,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Melody"
+  },
+  {
+    "title": "Niraive",
+    "artist": "Hello Kadhal",
+    "language": "Tamil",
+    "duration_sec": 240,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Romantic"
+  },
+  {
+    "title": "Jailer 2",
+    "artist": "Jailer 2",
+    "language": "Tamil",
+    "duration_sec": 257,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Action"
+  },
+  {
+    "title": "Unfinished Business",
+    "artist": "Jailer 2",
+    "language": "Tamil",
+    "duration_sec": 179,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Theme"
+  },
+  {
+    "title": "O.M: Operation Mole",
+    "artist": "O.M: Operation Mole",
+    "language": "Tamil",
+    "duration_sec": 196,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Thriller"
+  },
+  {
+    "title": "Fire Song",
+    "artist": "Arasan",
+    "language": "Tamil",
+    "duration_sec": 213,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Energetic"
+  },
+  {
+    "title": "Koodinge",
+    "artist": "Sathyavan Savithiri",
+    "language": "Tamil",
+    "duration_sec": 230,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Folk"
+  },
+  {
+    "title": "Senjudare",
+    "artist": "O.M: Operation Mole",
+    "language": "Tamil",
+    "duration_sec": 247,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Melody"
+  },
+  {
+    "title": "Mookuthi Amman 2 - Mahasakthi",
+    "artist": "OST",
+    "language": "Tamil",
+    "duration_sec": 264,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Devotional"
+  },
+  {
+    "title": "Mangala Vanname",
+    "artist": "Ramayana",
+    "language": "Tamil",
+    "duration_sec": 186,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 118,
+    "mood": "Classical"
+  },
+  {
+    "title": "Veezha Veera",
+    "artist": "OM Chapter 1: Udhiram",
+    "language": "Tamil",
+    "duration_sec": 203,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 125,
+    "mood": "Anthem"
+  },
+  {
+    "title": "Scene",
+    "artist": "Tamil Hits",
+    "language": "Tamil",
+    "duration_sec": 220,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 90,
+    "mood": "Vibe"
+  },
+  {
+    "title": "FA FA FA",
+    "artist": "OM Chapter 1: Udhiram",
+    "language": "Tamil",
+    "duration_sec": 237,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 97,
+    "mood": "Beat"
+  },
+  {
+    "title": "OM Special Duty",
+    "artist": "OM Chapter 1: Udhiram",
+    "language": "Tamil",
+    "duration_sec": 254,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 104,
+    "mood": "Score"
+  },
+  {
+    "title": "One Name",
+    "artist": "Jailer 2",
+    "language": "Tamil",
+    "duration_sec": 176,
+    "cover_url": "/assets/covers/folk-rhythm.webp",
+    "bpm": 111,
+    "mood": "Theme"
+  },
+  {
+    "title": "Risk It All",
+    "artist": "The Romantic",
+    "language": "English",
+    "duration_sec": 193,
+    "cover_url": "/assets/covers/acoustic-english.webp",
+    "bpm": 118,
+    "mood": "Pop"
+  }
+]

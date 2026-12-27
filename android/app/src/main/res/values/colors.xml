@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lmm_bg">#0B0D14</color>
+    <color name="lmm_surface">#131622</color>
+    <color name="lmm_surface_2">#1A1E2E</color>
+    <color name="lmm_surface_hover">#22283D</color>
+    <color name="lmm_border">#14FFFFFF</color>
+    <color name="lmm_text">#F4F4F6</color>
+    <color name="lmm_text_muted">#9BA1B4</color>
+    <color name="lmm_accent">#E8A849</color>
+    <color name="lmm_accent_dark">#C26D27</color>
+    <color name="lmm_accent_soft">#24E8A849</color>
+    <color name="lmm_accent_2">#3B82F6</color>
+    <color name="lmm_danger">#EF4444</color>
+    <color name="lmm_success">#22C55E</color>
+    <color name="lmm_black">#0B0D14</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Live Music Moment</string>
+    <string name="app_tagline">Suno dil ke sur</string>
+    <string name="hero_eyebrow">LIVE MUSIC MOMENT</string>
+    <string name="hero_title">Feel every beat.</string>
+    <string name="hero_subtitle">Discover Hindi, Punjabi, Bhojpuri, Haryanvi, Tamil, Indipop, and English tracks built for fast, reliable listening.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_profile">Profile</string>
+</resources>
